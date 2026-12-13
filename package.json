@@ -1,0 +1,11 @@
+{
+  "name": "eventverse",
+  "version": "1.0.0",
+  "description": "EventVerse - Full Event Management System (AWS Build Sprint)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Nehal Gurupanchang",
+  "license": "MIT"
+}
